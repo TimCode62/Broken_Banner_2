@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d5c2c8c320e9894fabdad97da70adc3, type: 3}
+  m_Name: ArmuresDuDragon
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: Armure du Dragon
+  icon: {fileID: 1006024891, guid: 5c17569fb9cef964d855eae0dee5c2eb, type: 3}
+  type: 4
+  power: 15
+  id: 1

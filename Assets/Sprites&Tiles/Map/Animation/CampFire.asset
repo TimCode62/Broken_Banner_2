@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: CampFire
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: -7519012063143179805, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 39962005725566234, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -2630035703461596525, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 8107342659637613259, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -7294982035888093457, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -3551542914978531822, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 5680249859620256577, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -4696514063948768032, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -3917499688757120942, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -7578481769336532367, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -7091449186970913462, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -1604642116264100401, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -4664794633854628771, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 6913732368554246615, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -2790246131610074598, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -5714441628313345079, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 1071071009080342718, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -6165807713462036522, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -6363053123740328470, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 8499467191253943904, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -3994938369602036975, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: -6367411322179571888, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  - {fileID: 3007045848383754301, guid: c43594094466a444eb39d351b594f44c, type: 3}
+  m_MinSpeed: 6
+  m_MaxSpeed: 6
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 16
